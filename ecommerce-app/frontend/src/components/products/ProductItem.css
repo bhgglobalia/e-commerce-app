@@ -1,0 +1,121 @@
+/* Card container */
+.product-card {
+  border: 1px solid #e0e0e0; /* soft border */
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Hover effect */
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Product title */
+.product-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+/* Product description */
+.product-card p {
+  font-size: 14px;
+  color: #555;
+  margin: 4px 0;
+  line-height: 1.4;
+}
+
+/* Product price */
+.product-card .price {
+  font-weight: 700;
+  font-size: 16px;
+  color: #111;
+  margin-top: 8px;
+}
+
+/* Stock & category */
+.product-card .stock {
+  font-size: 13px;
+  color: #888;
+}
+
+.product-card .category {
+  font-size: 13px;
+  color: #888;
+  font-style: italic;
+}
+
+/* Action buttons */
+.product-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.product-actions button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  background-color: #f5f5f5; /* neutral gray background */
+  color: #333;
+}
+
+.product-actions button:hover {
+  background-color: #e0e0e0;
+  transform: translateY(-2px);
+}
+
+/* Admin buttons */
+.product-actions .edit-btn {
+  background-color: #1976d2; /* soft blue */
+  color: #fff;
+}
+
+.product-actions .edit-btn:hover {
+  background-color: #115293;
+}
+
+.product-actions .delete-btn {
+  background-color: #d32f2f; /* muted red */
+  color: #fff;
+}
+
+.product-actions .delete-btn:hover {
+  background-color: #9a1c1c;
+}
+
+/* Customer buttons */
+.product-actions .cart-btn {
+  background-color: #388e3c; /* soft green */
+  color: #fff;
+}
+
+.product-actions .cart-btn:hover {
+  background-color: #273a63;
+}
+
+.product-actions .view-btn {
+  background-color: #25b6f9; /* soft yellow/gold */
+  color: #fff;
+}
+
+.product-actions .view-btn:hover {
+  background-color: #003fb5;
+}

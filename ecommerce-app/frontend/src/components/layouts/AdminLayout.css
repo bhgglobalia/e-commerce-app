@@ -1,0 +1,58 @@
+/* Container for the dashboard */
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+/* Sidebar styling */
+.admin-sidebar {
+  width: 220px;
+  background-color: #222;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: sticky;  /* <-- keeps it fixed while scrolling */
+  top: 0;
+  height: 100vh;     /* full height of the viewport */
+}
+
+/* Sidebar links */
+.sidebar-links a {
+  display: block;
+  color: #fff;
+  margin-bottom: 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.sidebar-links a:hover {
+  color: #0d6efd;  /* highlight on hover */
+}
+
+/* Logout button */
+.logout-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #b02a37;
+}
+
+/* Main content area */
+.admin-main {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;   /* allows scrolling inside main area */
+  max-height: 100vh;
+}
